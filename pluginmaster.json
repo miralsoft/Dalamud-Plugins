@@ -3,7 +3,7 @@
     "Author": "Sanaka",
     "Name": "Eorzea Arsenal",
     "InternalName": "EorzeaArsenalPlugin",
-    "AssemblyVersion": "1.3.0.0",
+    "AssemblyVersion": "2.0.0.0",
     "Description": "Reads your gearsets across all jobs and pushes them to your Eorzea Arsenal account so the web app can show your gear vs BiS, and can optionally upload which equippable items you own (inventory + retainers). Each set keeps its identity, so reordering or renaming never moves a pinned BiS target or a team share; where a set cannot be told apart the plugin asks instead of guessing. Connect once (browser approval or paste an API key), then use /xivarsenal. Bilingual DE/EN. Using Dalamud violates the FFXIV ToS; all uploads are strictly opt-in.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/miralsoft/Dalamud-Eorzea-Arsenal",
@@ -24,9 +24,9 @@
     "LoadPriority": 0,
     "IconUrl": "https://xivarsenal.app/assets/img/logo-512.png",
     "Punchline": "Push your gearsets to Eorzea Arsenal to compare them against BiS.",
-    "DownloadLinkInstall": "https://github.com/miralsoft/Dalamud-Eorzea-Arsenal/releases/download/v1.3.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/miralsoft/Dalamud-Eorzea-Arsenal/releases/download/v1.3.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/miralsoft/Dalamud-Eorzea-Arsenal/releases/download/v1.3.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/miralsoft/Dalamud-Eorzea-Arsenal/releases/download/v2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/miralsoft/Dalamud-Eorzea-Arsenal/releases/download/v2.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/miralsoft/Dalamud-Eorzea-Arsenal/releases/download/v2.0.0/latest.zip",
     "AcceptsFeedback": true
   },
   {
