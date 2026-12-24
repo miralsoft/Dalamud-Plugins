@@ -17,7 +17,8 @@ been before.
   singular legacy address answer `application/json` with all three entries. The versions are not
   written down here on purpose: they move with every plugin release, and `./scripts/check.ps1`
   prints the current ones (C-12).
-- **Next:** watch the scheduled run at `:17`. See the note below.
+- **Next:** nothing open. Run by hand on 2026-12-24 after Eorzea Arsenal 2.0.0, all three entries at their
+  newest release; its introduction in the README was brought up to that version.
 
 ### One red run on 2026-08-17, investigated and closed
 
@@ -59,7 +60,8 @@ next scheduled run did not prove for free. It came back green on schedule.
 - An authenticated GitHub CLI (`gh`) is available in this environment as of 2026-08-17 (account
   `miralsoft`, scopes include `workflow`), which was not true earlier the same day. Run logs and
   workflow state can be read directly (`gh run list`, `gh run view --log-failed`); this closed the
-  red-run investigation above. Whether it can also dispatch a workflow run has not been tried yet.
+  red-run investigation above. It can also dispatch the *Index* run (`gh workflow run index.yml`), done on
+  2026-12-24.
 - Communication with the owner is in German. Everything written into this repository is English.
 - The public routes on `xivarsenal.app` belong to the website project and are maintained there. This
   repository never changes them.

@@ -28,16 +28,17 @@ https://xivarsenal.app/plugins.json
 your BiS.**
 
 The plugin reads your gearsets across every job and sends them to your account, so the website can
-put your current gear side by side with your BiS. On top of that:
+put your current gear side by side with your BiS. In the game, everything is in one window:
 
-- **Gear vs. BiS:** see right in the game which pieces are still missing, including the tomestones,
-  books and upgrade materials they take.
-- **Shopping guide:** what to pick up next, where it comes from and what it costs.
-- **Weekly tasks:** keep Unreal, Wondrous Tails and your weekly runs in view.
-- **Teams:** calendar, mitigation plans, loot and reminders for your static.
-- **Inventory** (optional): materials and gear from your bags, retainers and saddlebag, so that
-  "I already have that one" is actually true.
-- Bilingual English/German. Every upload is strictly opt-in.
+- **Gear vs. BiS:** see which pieces are still missing, including the tomestones, books and upgrade
+  materials they take, also right at the item when you hover over it.
+- **Purchase advisor:** what to get next, in which order and what it costs.
+- **Goals and relics:** what you are working towards and how far your relic weapons and tools are.
+- **Teams:** events, calendar, line-up, mitigation plans, farm and reminders for your static.
+- **Up to date by itself:** once connected, your gearsets, items, currencies, collection and weekly
+  checklist reach the website on their own. You choose what is sent, and nothing is sent before you
+  have connected the plugin.
+- Bilingual English/German.
 
 → **[Go to the plugin: miralsoft/Dalamud-Eorzea-Arsenal](https://github.com/miralsoft/Dalamud-Eorzea-Arsenal)**
 · [Website](https://xivarsenal.app)
@@ -93,6 +94,6 @@ sets themselves, on a bar you can leave on screen and in a window you can genuin
 ## Problems or requests?
 
 Best raised at the plugin itself. For Eorzea Arsenal you can even do it from inside the game, using
-the bug button in the title bar of every window. For Fate Compass, open an issue in
+the bug button in the title bar of its window. For Fate Compass, open an issue in
 [its repository](https://github.com/miralsoft/Dalamud-Fate-Compass/issues), and for Gearbook in
 [its own](https://github.com/miralsoft/Dalamud-Gearbook/issues).
